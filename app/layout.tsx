@@ -61,6 +61,12 @@ export const viewport: Viewport = {
   viewportFit: "cover",
 };
 
+// Retired (2026-12-09): the game lives on as Explain Like I'm 5 in Party Pack.
+// GitHub Pages can't send a 301, so the page sends the browser on before
+// anything loads, keeping shared setup links (?pack=&mode=&time=&tribes=).
+const NEW_HOME = "https://party-pack.jason-lzx.workers.dev/eli5/";
+const redirectNow = `location.replace(${JSON.stringify(NEW_HOME)}+location.search+location.hash)`;
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -71,6 +77,12 @@ export default function RootLayout({
       lang="en"
       className={`${displayFont.variable} ${bodyFont.variable} h-full antialiased`}
     >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: redirectNow }} />
+        <noscript>
+          <meta httpEquiv="refresh" content={`0;url=${NEW_HOME}`} />
+        </noscript>
+      </head>
       <body className="min-h-full">
         {children}
         <div className="rotate-lock">
