@@ -1,5 +1,5 @@
 > **Retired.** Ooga Tabooga is now **Explain Like I'm 5** in Party Pack:
-> https://party-pack.jason-lzx.workers.dev/eli5/ . Old links redirect there.
+> https://omopartypack.com/eli5/ . Old links redirect there.
 > This repo is the archive; work happens in `omofish/party-pack`.
 
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
